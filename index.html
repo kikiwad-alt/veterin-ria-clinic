@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dra. Edy Fernandes — Atendimento Veterinário a Domicílio</title>
+  <meta name="description" content="Atendimento veterinário a domicílio na região de São Paulo — Dra. Edy Fernandes. Consultas, vacinação, emergências e cuidados no conforto da sua casa.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0f6b63;--accent-dark:#0d5549;--bg:#f6f7f8;--card:#fff;--muted:#6b7280;--radius:14px;--max-width:1100px}
+    *{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#111827;background:var(--bg);line-height:1.5}
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+    header.site-header{background:linear-gradient(90deg, rgba(15,107,99,0.95), rgba(13,85,73,0.95));color:#fff;padding:28px 0;border-bottom-left-radius:20px;border-bottom-right-radius:20px;box-shadow:0 6px 18px rgba(13,85,73,0.12)}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent-dark);box-shadow:0 6px 18px rgba(0,0,0,0.08);object-fit:cover}
+    .brand h1{margin:0;font-size:20px;font-weight:600}.brand p{margin:0;font-size:13px;opacity:0.92}
+    nav.top-nav{display:flex;justify-content:flex-end;gap:18px;margin-top:-48px}nav.top-nav a{color:#e6f6f4;text-decoration:none;font-weight:600;padding:10px 14px;border-radius:10px}nav.top-nav a.cta{background:rgba(255,255,255,0.12);backdrop-filter:blur(4px)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+    .hero-card{background:var(--card);padding:32px;border-radius:var(--radius);box-shadow:0 12px 30px rgba(16,24,40,0.06)}
+    .hero h2{margin:0 0 12px;font-size:28px}
+    .lead{margin:0 0 18px;color:var(--muted)}.cta-row{display:flex;gap:12px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{border:1px solid rgba(15,107,99,0.14);color:var(--accent-dark);background:transparent}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    .muted{color:var(--muted);font-size:14px}
+    .about{display:flex;gap:28px;align-items:center}.about img{width:360px;height:260px;object-fit:cover;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.06)}
+    .testimonials{display:grid;grid-template-columns:1fr 1fr;gap:18px}.quote{font-style:italic;color:var(--muted)}
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:20px}form{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 8px 26px rgba(2,6,23,0.06)}label{display:block;font-weight:600;margin-bottom:6px}input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ee;background:#fbfcfd}textarea{min-height:120px}
+    .contact-info{background:transparent;padding:16px}.info-item{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}.small{font-size:13px;color:var(--muted)}footer{margin-top:40px;padding:32px 0;text-align:center;color:var(--muted);font-size:14px}
+    @media (max-width:1000px){.hero{grid-template-columns:1fr}.about{flex-direction:column}.grid{grid-template-columns:repeat(2,1fr)}.testimonials{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}nav.top-nav{justify-content:center;margin-top:18px}}@media (max-width:560px){.grid{grid-template-columns:1fr}.brand h1{font-size:16px}.logo{width:52px;height:52px;font-size:16px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div class="brand">
+        <!-- LOGO ATUALIZADA -->
+        <img class="logo" src="juju" alt="Dra. Edy Fernandes" />
+        <div>
+          <h1>Dra. Edy Fernandes</h1>
+          <p>Atendimento Veterinário a Domicílio • Região de São Paulo</p>
+        </div>
+      </div>
+      <nav class="top-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="cta">Agendar Visita</a>
+      </nav>
+    </div>
+  </header>
+
+  
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Atendimento veterinário no conforto da sua casa</h2>
+        <p class="lead">Consultas, vacinação, emergência e acompanhamento clínico a domicílio em São Paulo — menos estresse para o pet e mais comodidade para a família.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contato">Solicitar Visita</a>
+          <a class="btn btn-outline" href="#servicos">Ver Serviços</a>
+        </div>
+        <hr style="margin:18px 0;border:none;border-top:1px solid #eef2f4">
+        <div style="display:flex;gap:18px;align-items:center">
+          <div style="min-width:0">
+            <p style="margin:0;font-weight:700">Atendimento domiciliar com padrão clínico</p>
+            <p class="small" style="margin:4px 0 0">Horarios a combinar sob agendamento — região de São Paulo</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <div class="card">
+          <h3>Atendimento a Domicílio</h3>
+          <p class="muted">Visitas agendadas com equipamento portátil para exames básicos e avançados atendimentos clínicos.</p>
+        </div>
+        <div class="card">
+          <h3>Emergência em Casa</h3>
+          <p class="muted">Atendimento rápido e humanizado para reduzir o estresse do animal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" style="margin-top:12px">
+      <h2 style="margin-bottom:12px">Serviços a Domicílio</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Consultas Domiciliares</h3>
+          <p class="muted">Avaliação clínica completa no ambiente do animal, orientações e plano de cuidados.</p>
+        </div>
+        <div class="card">
+          <h3>Vacinação em Casa</h3>
+          <p class="muted">Protocolos de vacinação aplicados no domicílio, com segurança e conforto.</p>
+        </div>
+        <div class="card">
+          <h3>Acompanhamento e Cuidados</h3>
+          <p class="muted">Monitorização de tratamentos, curativos e orientações nutricionais no lar do paciente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" style="margin-top:36px">
+      <h2>Sobre a Dra. Edy</h2>
+      <div class="about" style="margin-top:14px">
+        <div>
+          <p class="muted">Médica veterinária com foco em atendimento a domicílio, priorizando o bem-estar do animal, diagnóstico precoce e tratamentos baseados em evidências. Atendimento humanizado para cães e gatos na região de São Paulo.</p>
+          <ul style="margin-top:12px;color:var(--muted)">
+            <li>Graduação em Medicina Veterinária</li>
+            <li>Especialização em Clínica de Animais</li>
+            <li>Experiência em atendimento domiciliar, vacinação e no tratamento da mais alta qualidade</li>
+          </ul>
+        </div>
+        <img src="IMG-20251108-WA0040.jpg" alt="Dra. Edy com gato" loading="lazy">
+      </div>
+    </section>
+
+    <section id="depoimentos" style="margin-top:36px">
+      <h2>Depoimentos</h2>
+      <div class="testimonials" style="margin-top:12px">
+        <div class="card">
+          <p class="quote">"Super rápida e atenciosa na vacinação e limpeza de tártaro dos meus pets me tirou todas as dúvidas... "</p>
+          <p style="margin-top:10px;font-weight:700">— Franscisca F.</p>
+        </div>
+        <div class="card">
+          <p class="quote">"Profissionalismo e empatia — perfeita para quem precisa de atendimento em casa."</p>
+          <p style="margin-top:10px;font-weight:700">— Antonio M.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" style="margin-top:36px">
+      <h2>Contato & Agendamentos</h2>
+      <div class="contact-grid" style="margin-top:12px">
+        <form action="#" onsubmit="alert('Formulário simulado — configure envio para servidor/WhatsApp.');return false;">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div>
+              <label for="nome">Nome</label>
+              <input id="nome" type="text" placeholder="Seu nome" required>
+            </div>
+            <div>
+              <label for="telefone">Telefone</label>
+              <input id="telefone" type="tel" placeholder="(11) 93144-8893" required>
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="seu@exemplo.com">
+          </div>
+          <div style="margin-top:12px">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" placeholder="Descreva o motivo do contato"></textarea>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:10px">
+            <button class="btn btn-primary" type="submit">Solicitar Visita</button>
+            <a class="btn btn-outline" href="tel:+55000000000">Ligar: (11) 93144-8898</a>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <div class="card">
+            <h3>Área de Atendimento</h3>
+            <p class="small">Atendimento domiciliar na região de São Paulo.</p>
+            <div style="height:12px"></div>
+            <h3>Horários</h3>
+            <p class="small">Horarios a combinar (agendamento)</p>
+            <div style="height:12px"></div>
+            <h3>Serviços</h3>
+            <p class="small">Consultas, vacinação, emergências e acompanhamento clínico a domicílio.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+<section class="services">
+    <h2>Serviços</h2>
+    <ul>
+        <li>✅ Consultas</li>
+        <li>🐾 Vacinas</li>
+        <li>🩺 Acompanhamento e orientação</li>
+        <li>💊 Tratamentos</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contato & Redes</h2>
+    <p>📍 São Paulo – SP</p>
+    <p>📱 WhatsApp: <a href="https://wa.me/5511931448893" target="_blank">Clique aqui para falar</a></p>
+  </section>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Dra. Edy Fernandes • Atendimento Veterinário a Domicílio • Região de São Paulo</p>
+        <p class="small">Pronto para integrar mapa, agendamento online e envio de mensagens para WhatsApp.</p>
+      </div>
+    </footer>
+  
+  </main>
+</body>
+</html>
+
